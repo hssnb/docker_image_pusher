@@ -4,6 +4,8 @@
 #xhofe/alist:latest
 #支持指定架构
 #--platform=linux/arm64 xiaoyaliu/alist
-eosphorosai/dbgpt:latest
+#eosphorosai/dbgpt:latest
 #测试
-
+agentmemory/memory-core:latest
+agentmemory/memory-hub:latest
+agentmemory/memory-proxy:latest
